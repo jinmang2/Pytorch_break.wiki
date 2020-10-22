@@ -1,1 +1,1 @@
-2020-10-22; `torch.nn.module.loss.py`
+2020-10-22; `torch.nn.module.loss.py` [link](https://github.com/jinmang2/Pytorch_break/wiki/loss)
