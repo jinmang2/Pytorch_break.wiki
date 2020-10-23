@@ -22,7 +22,7 @@ PY3 = sys.version_info[0] == 3
 PY37 = sys.version_info[0] == 3 and sys.version_info[1] >= 7
 ```
 
-## Functions
+## Components
 - `with_metaclass(meta, *bases)` license: six
     - [Understand with metacalss](https://stackoverflow.com/questions/18513821/python-metaclass-understanding-the-with-metaclass)
     - 메타 클래스를 정의!
